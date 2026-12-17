@@ -4,6 +4,11 @@ title: About
 permalink: /
 ---
 
+<figure style="text-align: center;">
+  <img src="{{ '/images/team_meeting_13-12-2026.png' | relative_url }}" alt="DQUEST team meeting, 13 December 2026" style="max-width: 100%;" />
+  <figcaption><em>Merry Christmas from our team!</em></figcaption>
+</figure>
+
 ## What is DQUEST?
 
 **Curiosity**, or the desire to acquire information about the world, is a solution to adapt to the endless world we live in. Initial research suggests that learning could indeed be enhanced by curiosity, and that curiosity could, in its turn, be enhanced by a metacognitive awareness of one’s own learning progress. We call here **metacognition** the control, monitoring and evaluation of one’s own thought process.
